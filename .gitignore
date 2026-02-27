@@ -1,0 +1,27 @@
+# ── Generated outputs (created by eeg_analysis_pipeline.py) ──────────────────
+output/
+__pycache__/
+*.pyc
+
+# ── Large / raw / duplicate .mat files ───────────────────────────────────────
+# Exclude ALL .mat files by default, then re-include the three pipeline inputs.
+*.mat
+
+# The three input .mat files actually needed to run the Python pipeline:
+!pure_MSE_correlation/Reshaped_All_msentropy.mat
+!MSE_accuracy_correlation/Reshaped_All_msentropy.mat
+!MSE_dance_correlation/Reshaped_All_msentropy.mat
+!Coherence_accuracy_correlation/FFT_Coh_result_EC.mat
+!Coherence_accuracy_correlation/FFT_Coh_result_Photo_video.mat
+
+# ── Draft / working documents (not useful to collaborators) ──────────────────
+*.docx
+*.pptx
+*.ppt
+*.fig
+*.mlx
+
+# ── Misc junk ─────────────────────────────────────────────────────────────────
+diary
+replay_*.log
+~$*
